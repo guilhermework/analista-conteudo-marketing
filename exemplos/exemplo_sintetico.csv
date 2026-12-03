@@ -1,0 +1,13 @@
+﻿coletado_em,fonte,plataforma,url,conta,data_publicacao,formato,duracao_seg,tema,gancho_3s,som,hashtags,visualizacoes,curtidas,comentarios,compartilhamentos,salvamentos,tempo_medio_seg,taxa_conclusao_pct,seguidores_ganhos,observacoes
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/1,@conta_exemplo_01,2026-11-01,tutorial,30,tema fictício A,Gancho fictício 1,som original,#exemplo,12000,900,60,150,300,14,40,25,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/2,@conta_exemplo_02,2026-11-03,talking head,12,tema fictício B,Gancho fictício 2,som original,#exemplo,4000,210,18,40,50,7,30,5,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/3,@conta_exemplo_03,2026-11-05,lista,45,tema fictício A,Gancho fictício 3,som B,#exemplo,8500,600,35,120,210,22,48,18,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/4,@conta_exemplo_04,2026-11-07,antes e depois,20,tema fictício C,Gancho fictício 4,som C,#exemplo,6200,380,22,70,95,11,55,9,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/5,@conta_exemplo_05,2026-11-09,POV,15,tema fictício B,Gancho fictício 5,som original,#exemplo,3100,140,9,30,28,5,35,3,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/6,@conta_exemplo_06,2026-11-11,tutorial,55,tema fictício A,Gancho fictício 6,som A,#exemplo,15000,1100,80,260,420,28,42,30,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/7,@conta_exemplo_07,2026-11-13,história pessoal,40,tema fictício D,Gancho fictício 7,som original,#exemplo,2400,90,6,15,14,3,25,1,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/8,@conta_exemplo_08,2026-11-15,tutorial,28,tema fictício C,Gancho fictício 8,som D,#exemplo,9800,640,41,140,230,17,50,20,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/9,@conta_exemplo_09,2026-11-17,humor,18,tema fictício D,Gancho fictício 9,som original,#exemplo,5200,300,25,55,60,8,36,6,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/10,@conta_exemplo_10,2026-11-19,lista,33,tema fictício A,Gancho fictício 10,som B,#exemplo,7300,470,30,95,160,19,47,14,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/11,@conta_exemplo_11,2026-11-21,talking head,22,tema fictício B,Gancho fictício 11,som original,#exemplo,2900,120,8,22,31,6,30,2,DADO FICTÍCIO
+2026-12-02,exemplo,TikTok,https://exemplo.invalid/video/12,@conta_exemplo_12,2026-11-23,antes e depois,26,tema fictício C,Gancho fictício 12,som C,#exemplo,11200,820,52,190,300,21,51,22,DADO FICTÍCIO
