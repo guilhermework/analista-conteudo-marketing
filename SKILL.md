@@ -97,6 +97,16 @@ Use para roteiros de vídeo curto e para vídeo de anúncio gerado com IA. Detal
 5. **IA e rotulagem.** IA serve para cenas abstratas, animações e fundos. Não clone voz nem imagem de pessoa real sem autorização por escrito. Confira a política da plataforma sobre conteúdo gerado por IA e rotule quando houver a opção.
 6. **Teste.** Duas versões de gancho antes de escalar. Medir conclusão e salvamentos por 100 curtidas.
 
+## Bases de terceiros (MIT) incorporadas
+
+Estas bases ficam em `references/bases-externas/`, com a licença e a atribuição de cada uma em [ATRIBUICOES.md](references/bases-externas/ATRIBUICOES.md). Leia só a pasta que combina com o pedido:
+
+- **Anúncios no Meta, Google e TikTok, com regras de operação:** `adloop-commands/` (comandos para criar anúncio, campanha, orçamento, diagnóstico de rastreamento e otimização) e `supermetrics-marketing-skills/` (fadiga de anúncio, ritmo de orçamento, desperdício, termos de pesquisa, relatórios de ROAS e auditoria de conta).
+- **Redes sociais e criativo:** `jwallaceparker-marketing-skills/` (páginas de venda, fluxo de e-mail, ganchos de anúncio, roteiro de conteúdo, voz de marca e prospecção fria).
+- **Relatórios e dados de conectores:** `windsor-marketing-skills/` (insights de CRM, e-commerce, Google Analytics 4, Search Console, Instagram, LinkedIn e outras fontes).
+
+Essas bases descrevem procedimentos. Quando dependem de um conector, a execução só acontece se a pessoa tiver o conector instalado e autorizado. Ações de escrita em conta continuam exigindo aprovação, como em todo este guia.
+
 ## Script de análise
 
 Para uma planilha preenchida, rode o script (só usa a biblioteca padrão do Python 3):

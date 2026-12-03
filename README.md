@@ -69,9 +69,20 @@ O script aceita CSV separado por vírgula ou por ponto e vírgula. Usa medianas 
 - As APIs oficiais de pesquisa do TikTok não servem para uso comum. A skill não faz scraping.
 - Os ganchos e formatos vêm de fontes públicas e de estudos com metodologias diferentes. Trate as recomendações como hipóteses a testar.
 
-## Skills de terceiros
+## Bases de terceiros
 
-Esta versão não inclui cópias de skills de terceiros. Quem quiser o conjunto completo de regras de tráfego pago, analytics, copywriting e SEO deve instalar essas skills separadamente, por exemplo pelo diretório de plugins do Claude. O arquivo `references/repositorios-github.md` lista repositórios que podem complementar a skill, com licença e data de atualização.
+A pasta `references/bases-externas/` reúne instruções (arquivos Markdown) de skills e comandos publicados sob licença MIT:
+
+- `adloop-commands/`: comandos e regras para anúncios no Google Ads, de Daniel Klose.
+- `jwallaceparker-marketing-skills/`: skills de páginas de venda, e-mail, ganchos, roteiro e voz de marca, de Joe Parker.
+- `supermetrics-marketing-skills/`: skills de análise de contas de anúncio e relatórios, da Supermetrics Oy.
+- `windsor-marketing-skills/`: skills de relatórios e dados de conectores, da Windsor.ai.
+
+Cada pasta traz a licença original. Os autores e os commits copiados estão em [ATRIBUICOES.md](references/bases-externas/ATRIBUICOES.md).
+
+Essas bases descrevem procedimentos. Quando dependem de um conector, a execução só acontece se a pessoa tiver o conector instalado e autorizado.
+
+Não foram copiados código de servidor, scripts nem repositórios sem licença. O arquivo `references/repositorios-github.md` lista outros repositórios para consulta.
 
 ## Licença
 

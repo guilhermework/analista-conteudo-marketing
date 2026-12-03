@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 1.1.0
+
+- Incorporou as bases em Markdown de skills e comandos MIT: adloop (comandos e regras), jwallaceparker, Supermetrics e Windsor, com atribuições em `references/bases-externas/ATRIBUICOES.md`.
+- Adicionou a seção "Bases de terceiros" ao SKILL.md.
+
 ## 1.0.0 (2026-12-02)
 
 Primeira versão pública, consolidando os modos A a G.
